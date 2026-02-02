@@ -1,0 +1,41 @@
+body {
+  font-family: Verdana, sans-serif;
+  background-color: #eef2f3;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  background-color: #222;
+  color: white;
+  padding: 10px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+select {
+  padding: 6px;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #aaa;
+  padding: 12px;
+}
+
+.card span {
+  color: #0a7c3a;
+  font-weight: bold;
+}
+

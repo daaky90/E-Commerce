@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop Items</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Shop Items</h1>
+
+  <div class="filters">
+    <select id="category">
+      <option value="all">All</option>
+      <option value="Tech">Tech</option>
+      <option value="Books">Books</option>
+      <option value="Fashion">Fashion</option>
+    </select>
+
+    <select id="price">
+      <option value="all">Any Price</option>
+      <option value="low">Below ₹1000</option>
+      <option value="high">Above ₹1000</option>
+    </select>
+  </div>
+
+  <div class="items" id="itemsBox"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
